@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nubo Café | Fresh bowls, wraps &amp; salads in Hauz Khas, Delhi</title>
+<meta name="description" content="Nubo is a calm, minimal café in Hauz Khas, New Delhi serving fresh bowls, wraps and salads made with recognisable ingredients. Dine in, take away or order on Zomato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a class="nav__logo" href="#top" aria-label="Nubo, back to top">
+    <img src="logo.png" alt="nubo" width="622" height="290">
+  </a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+    <span></span><span></span>
+  </button>
+  <nav id="menu" class="nav__links" aria-label="Main">
+    <a href="#top">Home</a>
+    <a href="#story">The Bowl</a>
+    <a href="#build">Build</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+    <a class="btn btn--small zlink" href="https://www.zomato.com/ncr/nubo-hauz-khas-new-delhi" target="_blank" rel="noopener">Order on Zomato <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HOME: spoon topples -> swirl of ingredients (hover to glow) -> table -->
+  <section class="story" id="story" aria-label="Nubo rice bowl">
+    <div class="story__sticky" id="storySticky">
+      <p class="story__label" id="storyLabel" aria-hidden="true">The Bowl</p>
+      <p class="story__side" aria-hidden="true">Section <b id="storyNum">01</b></p>
+      <ol class="story__dots" id="storyDots" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
+      <div class="glowdot" id="glowDot" aria-hidden="true"></div>
+
+      <div class="story__headline">
+        <div class="phase phase--0">
+          <p class="eyebrow">Hauz Khas · Dine in · Take away</p>
+          <h1>Fresh food, <em>made simple.</em></h1>
+          <p class="lead">Real ingredients, thoughtfully put together. Bowls, wraps and salads for everyday eating, in a calm corner of Hauz Khas.</p>
+          <div class="hero__cta">
+            <a class="btn btn--dark zlink" href="https://www.zomato.com/ncr/nubo-hauz-khas-new-delhi" target="_blank" rel="noopener">Make your own bowl <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" href="#build">Try the bowl builder</a>
+          </div>
+          <p class="hint" aria-hidden="true">Scroll to tip the spoon</p>
+        </div>
+        <div class="phase phase--1" id="phase1">
+          <p class="eyebrow">The ingredients</p>
+          <h2>Nothing you can’t pronounce.</h2>
+          <p class="lead">Move over the swirl and each ingredient lights up. Click the ones you love.</p>
+          <ul class="legend" id="legend" aria-label="Ingredients in a Nubo bowl"></ul>
+        </div>
+      </div>
+
+      <div class="phase phase--2 story__title2" aria-hidden="true">
+        <h2>Your bowl is ready.</h2>
+      </div>
+
+      <div class="bbowl" id="bBowl" aria-hidden="true">
+        <img class="bbowl__img" src="bowl-real.png" alt="" width="961" height="577">
+        <div class="bbowl__fill" id="bMound"><img src="bowl-fill.png" alt="" width="504" height="504"></div>
+      </div>
+      <div class="spoon" id="spoon" aria-hidden="true"></div>
+      <div class="swirl" id="swirl" role="group" aria-label="Floating ingredients: brown rice, black beans, chicken, cheese, sour cream, pico de gallo, avocado and crunchy tortilla strips"></div>
+      <div class="bbowl bbowl--front" id="bBowlFront" aria-hidden="true">
+        <img class="bbowl__img" src="bowl-real-front.png" alt="" width="961" height="577">
+      </div>
+      <div class="story__plate" id="sPlate"><img src="bowl-top.jpg" alt="A rice bowl topped with black beans, shredded chicken, avocado, cheese, sour cream, pico de gallo and crunchy tortilla strips" width="673" height="642"></div>
+
+      <div class="tag" id="tag" aria-hidden="true"><b></b><span></span></div>
+      <div class="tray" id="tray" aria-live="polite"><span class="tray__title">Your picks</span><span class="tray__items" id="trayItems"></span></div>
+      <a class="btn story__cta zlink" id="sCta" href="https://www.zomato.com/ncr/nubo-hauz-khas-new-delhi" target="_blank" rel="noopener">Make your own bowl on Zomato <span aria-hidden="true">↗</span></a>
+      <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__copy reveal">
+        <p class="eyebrow">About Nubo</p>
+        <h2>Real food. Better habits.</h2>
+        <p>Nubo is a modern café in Hauz Khas built around one idea: food that is nutritious and satisfying should also be easy. The room is clean, minimal and quiet, and the menu is short on fuss and long on recognisable ingredients.</p>
+        <p>Order a bowl for lunch, grab a wrap on the way, or stay for a while. It works as well at a table as it does at the take-away window.</p>
+      </div>
+      <ul class="cards reveal">
+        <li><span class="cards__no" aria-hidden="true">01</span><h3>Fresh bowls</h3><p>Grain, protein, toppings and sauces, layered your way.</p></li>
+        <li><span class="cards__no" aria-hidden="true">02</span><h3>Wraps &amp; salads</h3><p>Quick, balanced meals for busy days.</p></li>
+        <li><span class="cards__no" aria-hidden="true">03</span><h3>Take away</h3><p>Order at the window or on Zomato and go.</p></li>
+      </ul>
+    </div>
+    <ul class="wrap values reveal" aria-label="What Nubo stands for">
+      <li><b>Fresh, made simple</b><span>Short menu, honest cooking.</span></li>
+      <li><b>No preservatives</b><span>Nothing hidden in the bowl.</span></li>
+      <li><b>No artificial additives</b><span>Ingredients you recognise.</span></li>
+      <li><b>Local &amp; seasonal</b><span>Sourced with the season in mind.</span></li>
+    </ul>
+  </section>
+
+  <!-- BUILDER -->
+  <section class="build" id="build">
+    <div class="wrap build__grid">
+      <div class="build__stage reveal" id="buildStage" role="img" aria-label="Your bowl. Tap ingredients on the right to fill it.">
+        <img class="build__base" src="build-base.jpg" alt="" width="673" height="642">
+        <canvas class="build__food" id="buildFood" width="1346" height="1284" aria-hidden="true"></canvas>
+        <img class="build__rim" src="build-rim.png" alt="" width="673" height="642">
+        <img class="build__full" id="buildFull" src="bowl-top.jpg" alt="" width="673" height="642">
+      </div>
+      <div class="build__panel reveal">
+        <p class="eyebrow">Your turn</p>
+        <h2>Make it yours.</h2>
+        <p class="lead">Pick an ingredient and your empty bowl fills up. Add more and everything shares the bowl. Tap again to take one out.</p>
+        <div class="chips" id="chips"></div>
+        <div class="build__bar">
+          <button class="btn btn--small" id="buildRandom" type="button">Surprise me</button>
+          <button class="btn btn--small btn--ghost" id="buildClear" type="button">Empty bowl</button>
+          <span class="build__count" id="buildCount" aria-live="polite">0 of 8 added</span>
+        </div>
+        <p class="build__msg" id="buildMsg" aria-live="polite">The bowl is empty. Tap an ingredient to fill it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CONTACT -->
+  <section class="visit" id="visit">
+    <div class="wrap visit__grid">
+      <div class="visit__info reveal">
+        <p class="eyebrow">Your table is waiting</p>
+        <h2>Come say hello.</h2>
+        <figure class="arch arch--small">
+          <img src="storefront.png" alt="The Nubo storefront: a curved cream building with a pink Nubo sign, arched glass doors and a take-away window" width="430" height="577">
+        </figure>
+        <dl class="facts">
+          <div><dt>Address</dt><dd>A 15A, 1, Block X,<br>Hauz Khas, New Delhi 110016</dd></div>
+          <div><dt>Hours</dt><dd>Every day, 10 am – 10 pm</dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/eatnubo/" target="_blank" rel="noopener">@eatnubo</a></dd></div>
+          <div><dt>Also at</dt><dd>Vasant Vihar, New Delhi<br>DLF Galleria, Gurugram</dd></div>
+          <div><dt>Order</dt><dd><a href="https://www.zomato.com/ncr/nubo-hauz-khas-new-delhi" target="_blank" rel="noopener">Nubo on Zomato ↗</a></dd></div>
+        </dl>
+      </div>
+
+      <form class="form reveal" id="form" novalidate>
+        <h3>Send us a message</h3>
+        <p class="form__hint">Questions, group orders or take-away enquiries.</p>
+        <label>Name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Email or phone
+          <input name="contact" autocomplete="email" required>
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form__status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__row">
+    <img src="logo.png" alt="nubo" width="622" height="290">
+    <p>© <span id="year">2026</span> Nubo. Website concept built as a student project with the owner's permission.</p>
+  </div>
+</footer>
+
+<script src="assets.js"></script>
+<script src="script.js"></script>
+<script src="builder.js"></script>
+<script src="story-data.js"></script>
+<script src="story.js"></script>
+
+</body>
+</html>
